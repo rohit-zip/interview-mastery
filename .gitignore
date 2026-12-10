@@ -1,0 +1,22 @@
+# Intellij Idea
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Java Compiled Classes
+*.class
+
+# Maven
+target/
+
+# Gradle
+.gradle/
+build/
+
+# VS Code
+.vscode/
+
+# AI Agents
+CLAUDE.md
