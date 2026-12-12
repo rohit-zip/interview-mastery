@@ -1,4 +1,4 @@
-package fundamentals.patterns;
+package dsa.fundamentals.patterns;
 
 /*
   Developer: Rohit Parihar

@@ -1,4 +1,4 @@
-package fundamentals.logic;
+package dsa.fundamentals.logic;
 
 /*
   Developer: Rohit Parihar
