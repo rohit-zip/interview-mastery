@@ -9,7 +9,9 @@ package dsa.fundamentals.arrays;
 
 public class SecondLargestElementWithoutSorting {
     static void main() {
-
+        System.out.println(secondLargest(new int[]{12, 35, 1, 10, 34, 1}));
+        System.out.println(secondLargest(new int[]{10, 10, 10}));
+        System.out.println(secondLargest(new int[]{5, 9, 9, 3}));
     }
 
     static int secondLargest(int[] arr) {
